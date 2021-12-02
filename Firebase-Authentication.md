@@ -17,4 +17,4 @@ For user registration, login, and sign out, the team decided to use Authenticati
 ## Log In
 
 
-##Sign Out
+## Sign Out
