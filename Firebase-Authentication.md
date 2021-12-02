@@ -1,8 +1,8 @@
-# Setting Up Authentication in Sign Up/Sign In Screens
+# Setting Up Authentication in Sign Up + Log In Screens
 
 For user registration, login, and sign out, the team decided to use Authentication from Firebase to authenticate the users using email and password. We configured our Firebase Auth set up along with our Firestore in our _config.firebase.ts_ file/
 
-## Sign Up:
+## Sign Up
 * Creating a **User** on **SignUpScreen.tsx** by using **{ auth }** imported from our firebase config file.
   * Our _async handleSignUp function_, it uses Firebase Auth's built-in **"createUserWithEmailAndPassword()"** method that takes the user-supplied email and password as parameters that have been stored in state, and then creates a user inside Firebase Authorization with the given email and password.
   * Once the user has been created, a "user" variable is returned from Firebase Auth and declared with userCredentials.user.
@@ -14,4 +14,4 @@ For user registration, login, and sign out, the team decided to use Authenticati
 
 * Once a user has signed up, the useEffect hook will check for the user's credentials with **_auth.onAuthStateChanged()_** to validate that if user has been authenticated through Firebase Auth, then will navigate to the next screen, which in this case is the _"HomePage"_.
 
-## Setting Up Sign In:
+## Log In
