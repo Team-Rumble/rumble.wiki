@@ -1,7 +1,8 @@
-## Setting Up Authentication in Sign Up/Sign In Screens
+# Setting Up Authentication in Sign Up/Sign In Screens
 
 For User registration, login, and sign out, the team decided to use Authentication from Firebase to authenticate the users using email and password.
 
+## Setting up SignUp:
 * Creating a **User** on **SignUpScreen.tsx** by using **{auth}** from our firebase file.
   * By creating an _async handleSignUp function_, it will use **{auth}** and its built in method called **"createUserWithEmailAndPassword()"** that will take the email and password as parameters that have been stored in state. This will create a user with the given email and password.
   * Once the user has been created, a "user" variable will be declare with the userCredentials.user.
