@@ -1,1 +1,1 @@
-Sign Up/ Log In
+## Setting Up Authentication in SignUp/SignIn Screens
