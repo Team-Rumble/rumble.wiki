@@ -9,7 +9,6 @@ For User registration, login, and sign out, the team decided to use Authenticati
   * To link this user created in authentication with Firestore, the team utilize **{doc, setDoc}** from firestore as follow:
 
           _await setDoc(doc(db, "users", user.uid), {email: email, password: password});_
-
   This means that we are awaiting for a new document to be inserted into the "users" collection, passing the "user.uid" as the document name and the information to be the email and password passed as an object.
 
 * Once User has signed up, the useEffect will check for the user with **_auth.onAuthStateChanged()_** to validate that if user has been authenticated, then will navigate to the given screen, which in this case is _"HomePage"_.
