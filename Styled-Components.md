@@ -1,0 +1,1 @@
+# Setting Up Styled-Components library into React Native for styling the application
