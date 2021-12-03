@@ -48,8 +48,23 @@ For user registration, login, and sign out, the team decided to use Authenticati
 ## Log In
 * Logging In as a **User** on **LogInScreen.tsx** by using **{auth}** imported from our firebase config file.
     * Our _async **handleLogin** function_ uses Firebase Auth's built-in "**signInWithEmailAndPassword()**" method that takes the user-supplied email and password as parameters for validation.
+
+          const userCredential = await auth.signInWithEmailAndPassword(
+            email,
+            password
+          );
+      const user = userCredential.user;
     
 *  Once a User has signed in, the useEffect hook will check for the User's credentials with **_auth.onAuthStateChanged()_** to validate that if User has been authenticated through Firebase Auth, then the User will be sent to the next screen, which will be the _"HomePage"_.
+
+          useEffect(() => {
+            const unsubscribe = auth.onAuthStateChanged((user) => {
+              if (user) {
+                navigation.replace("HomePage");
+              }
+            });
+            return unsubscribe;
+          }, []);
 
 ## Sign Out
 * Signing out as a **User** on **"SCREEN-NAME"** by using **{auth}** imported from our firebase config file.
