@@ -1,6 +1,22 @@
 # Setting Up Authentication in Sign Up + Log In Screens
 
-For user registration, login, and sign out, the team decided to use Authentication from Firebase to authenticate the users using email and password. We configured our Firebase Auth set up along with our Firestore in our _config.firebase.ts_ file/
+For user registration, login, and sign out, the team decided to use Authentication from Firebase to authenticate the users using email and password. We configured our Firebase Auth set up along with our Firestore in our _config.firebase.ts_ file/ as follow:
+
+          _import firebase from "firebase/compat/app"_
+          _import "firebase/compat/auth"_
+          
+          const firebaseConfig: Config = {
+              apiKey: ...,
+              authDomain: ...,
+              projectId: ...,
+              storageBucket: ...,
+              messagingSenderId: ...,
+              appId: ...,
+              measurementId: ...,
+          }
+
+          _export const auth = firebase.auth();_
+
 
 ## Sign Up
 * Creating a **User** on **SignUpScreen.tsx** by using **{ auth }** imported from our firebase config file.
