@@ -2,8 +2,8 @@
 
 For user registration, login, and sign out, the team decided to use Authentication from Firebase to authenticate the users using email and password. We configured our Firebase Auth set up along with our Firestore in our _config.firebase.ts_ file/ as follow:
 
-          _import firebase from "firebase/compat/app"_
-          _import "firebase/compat/auth"_
+          import firebase from "firebase/compat/app"
+          import "firebase/compat/auth"
           
           const firebaseConfig: Config = {
               apiKey: ...,
@@ -15,7 +15,7 @@ For user registration, login, and sign out, the team decided to use Authenticati
               measurementId: ...,
           }
 
-          _export const auth = firebase.auth();_
+          export const auth = firebase.auth();
 
 
 ## Sign Up
