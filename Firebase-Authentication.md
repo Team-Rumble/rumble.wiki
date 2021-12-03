@@ -21,7 +21,8 @@ For user registration, login, and sign out, the team decided to use Authenticati
 ## Sign Up
 * Creating a **User** on **SignUpScreen.tsx** by using **{ auth }** imported from our firebase config file.
 
-          import { auth } from "../../config/firebase";
+          import db, { auth } from "../../config/firebase";
+          import { doc, setDoc } from "firebase/firestore";
 
   * Our _async **handleSignUp** function_, it uses Firebase Auth's built-in **"createUserWithEmailAndPassword()"** method that takes the user-supplied email and password as parameters that have been stored in state, and then creates a user inside Firebase Authorization with the given email and password.
 
@@ -50,6 +51,9 @@ For user registration, login, and sign out, the team decided to use Authenticati
 
 ## Log In
 * Logging In as a **User** on **LogInScreen.tsx** by using **{auth}** imported from our firebase config file.
+
+          import { auth } from "../../config/firebase";
+
     * Our _async **handleLogin** function_ uses Firebase Auth's built-in "**signInWithEmailAndPassword()**" method that takes the user-supplied email and password as parameters for validation.
 
           const userCredential = await auth.signInWithEmailAndPassword(
