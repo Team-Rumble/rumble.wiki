@@ -19,7 +19,7 @@ For user registration, login, and sign out, the team decided to use Authenticati
 
 
 ## Sign Up
-* Creating a **User** on **SignUpScreen.tsx** by using **{ auth }** imported from our firebase config file.
+* Creating a **User** on **SignUpScreen.tsx** by using **{ auth, db, doc, setDoc }** imported from our firebase config file.
 
           import db, { auth } from "../../config/firebase";
           import { doc, setDoc } from "firebase/firestore";
