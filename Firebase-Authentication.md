@@ -53,7 +53,7 @@ For user registration, login, and sign out, the team decided to use Authenticati
             email,
             password
           );
-      const user = userCredential.user;
+          const user = userCredential.user;
     
 *  Once a User has signed in, the useEffect hook will check for the User's credentials with **_auth.onAuthStateChanged()_** to validate that if User has been authenticated through Firebase Auth, then the User will be sent to the next screen, which will be the _"HomePage"_.
 
