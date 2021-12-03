@@ -22,15 +22,15 @@ For user registration, login, and sign out, the team decided to use Authenticati
 * Creating a **User** on **SignUpScreen.tsx** by using **{ auth }** imported from our firebase config file.
   * Our _async **handleSignUp** function_, it uses Firebase Auth's built-in **"createUserWithEmailAndPassword()"** method that takes the user-supplied email and password as parameters that have been stored in state, and then creates a user inside Firebase Authorization with the given email and password.
 
-          _const userCredential = await auth.createUserWithEmailAndPassword(_
-                _email,_
-                _password_
-          _);_
+          const userCredential = await auth.createUserWithEmailAndPassword(
+                email,
+                password
+          );
 
   * Once the user has been created, a "user" variable is returned from Firebase Auth and declared with userCredentials.user.
   * This Firebase Auth user is then linked to our Firestore database with the Firestore **{ doc, setDoc }** methods as follows:
  
-          _await setDoc(doc(db, "users", user.uid), {email: email, password: password});_
+          await setDoc(doc(db, "users", user.uid), {email: email, password: password});
 
   This creates a new document out of the email and password object, named with the "user.id" from Firebase Auth, and inserts it into the "users" collection, where the rest of the user's account data can be kept as it gets filled out.
 
