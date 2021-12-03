@@ -4,7 +4,7 @@ For user registration, login, and sign out, the team decided to use Authenticati
 
 ## Sign Up
 * Creating a **User** on **SignUpScreen.tsx** by using **{ auth }** imported from our firebase config file.
-  * Our _async handleSignUp function_, it uses Firebase Auth's built-in **"createUserWithEmailAndPassword()"** method that takes the user-supplied email and password as parameters that have been stored in state, and then creates a user inside Firebase Authorization with the given email and password.
+  * Our _async **handleSignUp** function_, it uses Firebase Auth's built-in **"createUserWithEmailAndPassword()"** method that takes the user-supplied email and password as parameters that have been stored in state, and then creates a user inside Firebase Authorization with the given email and password.
   * Once the user has been created, a "user" variable is returned from Firebase Auth and declared with userCredentials.user.
   * This Firebase Auth user is then linked to our Firestore database with the Firestore **{ doc, setDoc }** methods as follows:
  
@@ -15,12 +15,12 @@ For user registration, login, and sign out, the team decided to use Authenticati
 * Once a User has signed up, the useEffect hook will check for the user's credentials with **_auth.onAuthStateChanged()_** to validate that if User has been authenticated through Firebase Auth, then will navigate to the next screen, which in this case is the _"HomePage"_.
 
 ## Log In
-* Logging In as a **User** on **LogInScreen** by using **{auth}** imported from our firebase config file.
-    * Our _async handleLogin function_ uses Firebase Auth's built-in **signInWithEmailAndPassword()** method that takes the user-supplied email and password as parameters for validation.
+* Logging In as a **User** on **LogInScreen.tsx** by using **{auth}** imported from our firebase config file.
+    * Our _async **handleLogin** function_ uses Firebase Auth's built-in "**signInWithEmailAndPassword()**" method that takes the user-supplied email and password as parameters for validation.
     
 *  Once a User has signed in, the useEffect hook will check for the User's credentials with **_auth.onAuthStateChanged()_** to validate that if User has been authenticated through Firebase Auth, then the User will be sent to the next screen, which will be the _"HomePage"_.
 
 ## Sign Out
 * Signing out as a **User** on <SCREEN-NAME> by using **{auth}** imported from our firebase config file.
-    * Our _async handleSignOut function_ uses Firebase Auth's built-in **signOut()** method.
-*  Once a User has signed out, the User will be sent to the LogInScreen.
+    * Our _async **handleSignOut** function_ uses Firebase Auth's built-in "**signOut()**" method.
+*  Once a User has signed out, the User will be sent to the "_LogInScreen_".
