@@ -74,6 +74,9 @@ For user registration, login, and sign out, the team decided to use Authenticati
           }, []);
 
 ## Sign Out
-* Signing out as a **User** on **"SCREEN-NAME"** by using **{auth}** imported from our firebase config file.
+* Signing out as a **User** on **UserProfileScreen.tsx** by using **{auth}** imported from our firebase config file.
     * Our _async **handleSignOut** function_ uses Firebase Auth's built-in "**signOut()**" method.
+
+          const user = await auth.signOut();
+
 *  Once a User has signed out, the User will be sent to the "_LogInScreen_".
