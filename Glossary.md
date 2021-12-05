@@ -18,14 +18,14 @@ Must be passed to _createStackNavigator<...>_ to use. In: **src/navigation/index
 
 ## Firebase Function Definitions
 
-* **createUserWithEmailAndPassword():**
+* ### **createUserWithEmailAndPassword():**
 Creates a new user account associated with the specified email address and password. On successful creation of the user account, this user will also be signed in to your application. User account creation can fail if the account already exists or the password is invalid.
 
-* **signInWithEmailAndPassword():**
+* ### **signInWithEmailAndPassword():**
 Asynchronously signs in using an email and password. Fails with an error if the email address and password do not match.
 
-* **onAuthStateChanged():**
+* ### **onAuthStateChanged():**
 Adds an observer for changes to the user's sign-in state.
 
-* **signOut():**
+* ### **signOut():**
 Signs out the current user.
