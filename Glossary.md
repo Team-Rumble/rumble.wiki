@@ -1,3 +1,14 @@
+## React-Native
+
+* ### **SafeAreaProvider**
+Allows you to position your content appropriately around notches, status bars, home indicators and other device or operating system specific interface elements. Provides SafeAreaView in place of View
+
+          import { SafeAreaProvider } from _"react-native-safe-area-context"_;
+
+          export default function App() {
+            return (<SafeAreaProvider>...</SafeAreaProvider>);
+          }
+
 ## Expo
 
 * ### **registerRootComponent:**
