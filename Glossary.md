@@ -1,3 +1,21 @@
+## React Navigation/ TypeScript
+
+* **type RootStackParamList:**
+Object type that contains mappings for route names to the params of the route
+ * This is used to type check route names and params. Specifying **@param** _undefined_ means the route has no params
+ * with params: _Profile: {userId: string }; Feed: { sort: 'latest' | 'top' } | undefined_;
+ * Must be passed to _createStackNavigator<...>_ to use. In: **src/navigation/index.tsx**
+
+         export type RootStackParamList = {
+           Navigation: undefined;
+           LogIn: undefined;
+           SignUp: undefined;
+           HomePage: undefined;
+           Chat: undefined;
+           UserProfile: undefined;
+           RivalsList: undefined
+         }
+
 ## Firebase Function Definitions
 
 * **createUserWithEmailAndPassword():**
