@@ -1,3 +1,14 @@
+## Expo
+
+* ### **registerRootComponent:**
+This function tells Expo what component to use as the root component for your app. In this project, that will be **App** from _App.tsx_.
+It does not return a value.
+
+          import { registerRootComponent } from 'expo';
+          
+          registerRootComponent(App);
+
+
 ## React Navigation/ TypeScript
 
 * ### **type RootStackParamList:**
