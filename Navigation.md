@@ -48,4 +48,6 @@ export const NavigationScreens: FC = ({}) => {
   );
 }
 ```
+## Navigation with Typescript
+
 
