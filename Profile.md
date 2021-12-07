@@ -23,4 +23,4 @@ This function is being invoke in a _useEffect()_ that only runs if the **rivalsI
                         if(!rivalsID.length) rivalsList()
                       }, [rivalsID])
 
-Third, once the state has been set with a list of rival's UIDs (User ID authomatically populated by Firebase Authentication at [SignUp](https://github.com/you-wanna-pc-of-me/rumble/wiki/Firebase-Authentication#sign-up)
+**Third**, once the state has been set with a list of rival's UIDs (User ID, [SignUp](https://github.com/you-wanna-pc-of-me/rumble/wiki/Firebase-Authentication#sign-up)), will need to create another async function **getRivals()** to get every rivals information:
