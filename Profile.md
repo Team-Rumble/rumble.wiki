@@ -2,7 +2,7 @@
 
 ## RIVALS
 
-**Rivals component's ** purpose is to display the a _list rivals a_ **User** has as accepted rivals.
+**Rivals component's ** purpose is to display a _list rivals a_ **User** has as accepted rivals.
 
 **First**, _we'll need to get the current User's reference information by using:_
 
