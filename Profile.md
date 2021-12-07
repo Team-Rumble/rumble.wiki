@@ -8,7 +8,7 @@ If the rival has not yet been accepted, it will display as pending.
 ## INTERESTS
 
 **Interests Component** displays the default lists of interests with the **User's** interests checked. 
-In the case that a User will like to change strategy into adding or removing an interest, the **User** will simply _check/uncheck_ the interest and press the **Set Interests button **to update the User's data.
+In the case that a User will like to change strategy into adding or removing an interest, the **User** will simply _check/uncheck_ the interest and press the **Set Interests button** to update the User's data.
 
 ## SETTINGS
 
