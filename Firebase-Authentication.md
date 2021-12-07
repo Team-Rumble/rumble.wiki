@@ -2,7 +2,7 @@
 
 For user registration, login, and sign out, the team decided to use Authentication from Firebase to authenticate the users using email and password. We configured our Firebase Auth set up along with our Firestore in our _config.firebase.ts_ file/ as follow:
 
-          ```import firebase from "firebase/compat/app"
+          import firebase from "firebase/compat/app"
           import "firebase/compat/auth"
           
           const firebaseConfig: Config = {
@@ -15,7 +15,7 @@ For user registration, login, and sign out, the team decided to use Authenticati
               measurementId: ...,
           }
 
-          export const auth = firebase.auth();```
+          export const auth = firebase.auth();
 
 
 ## Sign Up
@@ -82,3 +82,7 @@ UID: auto populated User ID by Firestore Authentication.
           const user = await auth.signOut();
 
 *  Once a User has signed out, the User will be sent to the "_LogInScreen_".
+
+```javascript
+const dog = mydog
+```
