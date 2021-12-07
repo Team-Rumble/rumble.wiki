@@ -82,7 +82,3 @@ UID: auto populated User ID by Firestore Authentication.
           const user = await auth.signOut();
 
 *  Once a User has signed out, the User will be sent to the "_LogInScreen_".
-
-```javascript
-const dog = mydog
-```
