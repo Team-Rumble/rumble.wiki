@@ -1,4 +1,4 @@
-# RIVALS | INTERESTS | SETTINGS
+# RIVALS | INTERESTS | SETTINGS => ProfileTabs.tsx
 
 ## RIVALS
 
