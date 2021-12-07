@@ -48,6 +48,26 @@ export const NavigationScreens: FC = ({}) => {
   );
 }
 ```
+As you can see, we also have a lot of code in our `screenOptions` object. This object on our stack navigator allows us to apply a header, with icons you can press to navigate to certain pages, and styling to any screen we're on.
 ## Navigation with Typescript
 
+Because Typescript is a typed language, it gets angry if we try to do things in code without telling it what types they are. Because of this, we have to give our screens a type.
 
+```
+ export type RootStackParamList = {
+  Navigation: undefined;
+  LogIn: undefined;
+  SignUp: undefined;
+  HomePage: undefined;
+  Chat: undefined;
+  UserProfile: undefined;
+  RivalsList: undefined
+  AppTabs: undefined
+}
+```
+Here we're telling Typescript that our screens are of the undefined type. Specifying a screen as undefined just means that it has no parameters. Next we define our stack, what we use to connect our screens together. 
+
+```
+const Stack = createNativeStackNavigator<RootStackParamList>();
+```
+Here we take our type object we created and assign it to our stack which we create with the call `createNativeStackNavigator`. This allows us to connect our type object with our screens so we don't get errors when creating our routes.
