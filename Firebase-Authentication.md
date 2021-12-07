@@ -38,6 +38,8 @@ For user registration, login, and sign out, the team decided to use Authenticati
 
   This creates a new document out of the email and password object, named with the "user.id" from Firebase Auth, and inserts it into the "users" collection, where the rest of the user's account data can be kept as it gets filled out.
 
+UID: auto populated User ID by Firestore Authentication.
+
 * Once a User has signed up, the useEffect hook will check for the user's credentials with **_auth.onAuthStateChanged()_** to validate that if User has been authenticated through Firebase Auth, then will navigate to the next screen, which in this case is the _"HomePage"_.
 
           useEffect(() => {
