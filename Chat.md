@@ -20,7 +20,8 @@ When the event listener catches a document being added to the collection. It set
         });
         
         return unsubscribe;
-    }, []); // empty array to prevent continuous calls of useLayoutEffect or useEffect. onSnapshot/QuerySnapshot will still be listening
+    }, []); // empty array to prevent continuous calls of useLayoutEffect or useEffect. onSnapshot/QuerySnapshot
+            // will still be listening
 
 ## Sending a Message
 The GiftedChat Component accepts the localState messages as property - which is then displayed. It also has a property onSend which sends the messages to the onSend function.
