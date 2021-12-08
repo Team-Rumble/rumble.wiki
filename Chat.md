@@ -51,7 +51,7 @@ Finally onSend constructs a proper message object of the message the local user 
 ## User to User Chat
 Hold my box of wine. 
 
-### sources: 
+## sources: 
 https://reactjs.org/docs/hooks-reference.html
 
 https://github.com/FaridSafi/react-native-gifted-chat
