@@ -8,6 +8,8 @@ The Home Page's local state tracks users in four levels:
 
 Every user document in Firestore has a _rivals_ array, which holds the IDs of all the users they've matched with, and a _pending_ array, which has the IDs of the users they've sent challenges to but haven't (yet) matched back with them. These two arrays make up the _nondisplayed_ state, which is updated once when the Home Page first loads and every time the user challenges another user (see **Matching** below), thus updating the rendered view, as the _users_ state is updated through a useEffect function that depends on the _nondisplayed_ state.
 
+Additionally, we have a listener on the User collection so when it updates (i.e. a new user signs up), the Home Page will rerender to include that new user in its display.
+
 ## Checkboxes
 React-Native lacks a built-in checkbox input component, so our checkboxes are two icons (one checked and one unchecked) that depend on local state to determine which icon to render. Each interest checkbox is passed a state setter function which flips that interest's status in state from true to false, or vice versa. Every time the _art_ checkbox is clicked, the _art_ state of the Home Page component is toggled, and so on.
 
