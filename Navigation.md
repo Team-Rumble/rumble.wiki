@@ -9,7 +9,7 @@ Once we have our `NavigationContainer` installed we'll place our screens inside 
 Our `Stack.Screen` is what we use to navigate to our different views. It functions like Route in React. This is what links each view and its components to the whole, so that everything is connected. In the end, the set up will look like this:
 
 
-```
+```javascript
 export const NavigationScreens: FC = ({}) => {
   return (
     <NavigationContainer> 
@@ -53,7 +53,7 @@ As you can see, we also have a lot of code in our `screenOptions` object. This o
 
 Because Typescript is a typed language, it gets angry if we try to do things in code without telling it what types they are. Because of this, we have to give our screens a type.
 
-```
+```javascript
  export type RootStackParamList = {
   Navigation: undefined;
   LogIn: undefined;
@@ -67,7 +67,7 @@ Because Typescript is a typed language, it gets angry if we try to do things in 
 ```
 Here we're telling Typescript that our screens are of the undefined type. Specifying a screen as undefined just means that it has no parameters. Next we define our stack, what we use to connect our screens together. 
 
-```
+```javascript
 const Stack = createNativeStackNavigator<RootStackParamList>();
 ```
 Here we take our type object we created and assign it to our stack which we create with the call `createNativeStackNavigator`. This allows us to connect our type object with our screens so we don't get errors when creating our routes.
